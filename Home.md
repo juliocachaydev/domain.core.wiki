@@ -17,5 +17,5 @@ After several years of writing domain layers for different apps, I developed a s
 More on the [Wiki](https://github.com/juliocachaydev/domain.core/wiki)
 
 ## Contact Me
-[Linked In Julio Cachay](https://www.linkedin.com/in/julio-cachay-2a159226b/)
+[LinkedIn Julio Cachay](https://www.linkedin.com/in/julio-cachay-2a159226b/)
 
