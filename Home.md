@@ -7,6 +7,10 @@ MIT
 ## Dependencies
 - Net 9
 
+## Nuget Package
+[Nuget Package here](https://www.nuget.org/packages/Jcg.Domain.Core)
+> dotnet add package Jcg.Domain.Core
+
 ## Motivation
 After several years of writing domain layers for different apps, I developed a set of strategies to speed development. This package contains some of those strategies.
 
